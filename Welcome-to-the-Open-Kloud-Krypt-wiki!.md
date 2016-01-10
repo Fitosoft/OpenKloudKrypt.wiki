@@ -1,5 +1,3 @@
-# Welcome to the Open Kloud Krypt wiki!
-
 # Introduction
 
 This project was recently started to create an open source solution that allows to transparently store files/data on existing cloud services. The project lead resides in Graz/AT, but participants from all over the world are welcome to join in any time.
